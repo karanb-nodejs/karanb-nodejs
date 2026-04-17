@@ -126,7 +126,7 @@
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-bhattkaran936%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhattkaran936@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karan%20Bhatt-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karanbhatt0510)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karan%20Bhatt-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karanbhatt-dev)
 [![Phone](https://img.shields.io/badge/Phone-%2B91%207383072552-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+917383072552)
 
 </div>
